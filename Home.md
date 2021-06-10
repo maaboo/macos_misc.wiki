@@ -1,4 +1,4 @@
-# Installig Ansible Using Homebrew on MacOS 10.13.x High Sierra
+# Install Ansible Using Homebrew on MacOS 10.13.x High Sierra
 
 1. Install XCode Command Line Tools first
 `xcode-select --install`
